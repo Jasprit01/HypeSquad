@@ -12,8 +12,8 @@ Switch your Discord **HypeSquad house** (Bravery, Brilliance or Balance) in seco
 ```
 HypeSquad Changer
 ┌──────────────┐
-│  house_id     │  1 = Bravery
-│  1 / 2 / 3    │  2 = Brilliance
+│  house_id    │  1 = Bravery
+│  1 / 2 / 3   │  2 = Brilliance
 └──────────────┘  3 = Balance
         │
         ▼
