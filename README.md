@@ -197,7 +197,7 @@ Created by **Jasprit Singh Chopra**.
 
 - **Discord:** `@__void.py__`
 - **Discord server:** https://discord.gg/4puuEMfU3m
-
+  Developed with the approvalof the owner, `@wavieo`.
 ---
 
 ## License
