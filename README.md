@@ -15,16 +15,16 @@ Failed (405): {"message": "405: Method Not Allowed", "code": 0}
 
 Files
 
-File     What it did     Status
-hype_squad.py     Changed house from the terminal (token needed)     Not working
-hypesquad.js     Changed house from the Discord console     Not working
+File What it did Status
+hype_squad.py Changed house from the terminal (token needed) Not working
+hypesquad.js Changed house from the Discord console Not working
 
 House IDs (for reference)
 
-house_id     House
-1     Bravery
-2     Brilliance
-3     Balance
+house_id House
+1 Bravery
+2 Brilliance
+3 Balance
 
 Safety
 
@@ -38,7 +38,7 @@ Created by Jasprit Singh Chopra.
 • Discord: <@1410852730427277374>
 • Discord server: https://discord.gg/4puuEMfU3m
 
-Developed with the approval of the owner, @wavieo.
+Developed with the approval of the owner, @runshood.
 
 License
 
